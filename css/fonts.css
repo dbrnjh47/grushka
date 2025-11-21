@@ -1,0 +1,30 @@
+@font-face {
+  font-family: 'Arial Narrow';
+  src: url('ArialNarrow.eot');
+  src: local('Arial Narrow'), local('ArialNarrow'),
+    url('/fonts/ArialNarrow.eot') format('embedded-opentype'),
+    url('/fonts/ArialNarrow.woff') format('woff'), url('/fonts/ArialNarrow.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Arial Narrow';
+  src: url('ArialNarrow-Bold.eot');
+  src: local('Arial Narrow Bold'), local('ArialNarrow-Bold'),
+    url('/fonts/ArialNarrow.eot') format('embedded-opentype'),
+    url('/fonts/ArialNarrow.woff') format('woff'), url('/fonts/ArialNarrow.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+}
+
+
+@font-face {
+  font-family: 'Arial-BoldMT';
+  src: url('Arial-BoldMT.eot');
+  src: local('Arial BoldMT'), local('Arial-BoldMT'),
+    url('/fonts/Arial-BoldMT.eot') format('embedded-opentype'),
+    url('/fonts/Arial-BoldMT.woff') format('woff'), url('/fonts/Arial-BoldMT.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+}
